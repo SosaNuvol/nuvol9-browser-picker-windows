@@ -1,0 +1,13 @@
+<Project>
+  <PropertyGroup>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <!-- Lets the Windows projects compile on non-Windows build machines (CI, containers). -->
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <Company>Nuvol9</Company>
+    <Product>Nuvol9 Browser Picker</Product>
+    <Version>0.1.0</Version>
+  </PropertyGroup>
+</Project>
